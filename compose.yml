@@ -1,0 +1,8 @@
+services:
+  mortgage-scraper:
+    build: .
+    image: mortgage-rate-scraper:local
+    restart: "no"
+
+    env_file:
+      - .env
