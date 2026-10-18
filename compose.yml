@@ -6,3 +6,12 @@ services:
 
     env_file:
       - .env
+
+    networks:
+      - default
+      - mysql
+
+networks:
+  mysql:
+    external: true
+    name: mysql
